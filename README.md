@@ -37,6 +37,7 @@ Me interesa construir soluciones escalables, aprender nuevas tecnologías y afro
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
 </p>
 
 ### Artificial Intelligence
