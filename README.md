@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Desarrollador Full Stack | Estudiante avanzado de Ingeniería en Sistemas de Información</b>
+  <b>Software Developer | Estudiante avanzado de Ingeniería en Sistemas de Información</b>
 </p>
 
 ---
