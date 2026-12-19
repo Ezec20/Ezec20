@@ -84,7 +84,7 @@ Ingeniería en Sistemas de Información
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ezec20&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
